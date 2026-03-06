@@ -1,0 +1,14 @@
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\obj\Debug\net8.0\KütüphaneProjesi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\obj\Debug\net8.0\KütüphaneProjesi.AssemblyInfoInputs.cache
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\obj\Debug\net8.0\KütüphaneProjesi.AssemblyInfo.cs
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\obj\Debug\net8.0\KütüphaneProjesi.csproj.CoreCompileInputs.cache
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\bin\Debug\net8.0\KütüphaneProjesi.exe
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\bin\Debug\net8.0\KütüphaneProjesi.deps.json
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\bin\Debug\net8.0\KütüphaneProjesi.runtimeconfig.json
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\bin\Debug\net8.0\KütüphaneProjesi.dll
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\bin\Debug\net8.0\KütüphaneProjesi.pdb
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\obj\Debug\net8.0\KütüphaneProjesi.dll
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\obj\Debug\net8.0\refint\KütüphaneProjesi.dll
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\obj\Debug\net8.0\KütüphaneProjesi.pdb
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\obj\Debug\net8.0\KütüphaneProjesi.genruntimeconfig.cache
+C:\Users\ardaa\source\repos\KütüphaneProjesi\KütüphaneProjesi\obj\Debug\net8.0\ref\KütüphaneProjesi.dll
